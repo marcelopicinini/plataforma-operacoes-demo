@@ -145,6 +145,15 @@ export default function EntradaDaPlataforma() {
           <Link href="/arquitetura" className="font-medium text-teal-700 hover:underline dark:text-teal-400">
             Ver a arquitetura
           </Link>
+          {" · "}
+          <a
+            href="https://github.com/marcelopicinini/plataforma-operacoes-demo"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-teal-700 hover:underline dark:text-teal-400"
+          >
+            Ver o código no GitHub
+          </a>
         </p>
       </section>
 

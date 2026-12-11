@@ -6,7 +6,7 @@ Plataforma de gestão industrial que eu projetei e construí sozinho, com Claude
 
 Esta versão pública roda sobre uma **fábrica fictícia de metal mecânica** (duas linhas, seis famílias de produto). Os números são simulados; as telas e as regras de cálculo são as da versão em produção.
 
-**Demo:** [plataforma-operacoes-industriais.vercel.app](https://plataforma-operacoes-industriais.vercel.app) · clique em **"Entrar na demonstração (sem cadastro)"**. Funciona no computador e no celular. A base volta ao estado original todo dia, então pode mexer à vontade.
+**Demo:** [plataforma-operacoes-industriais.vercel.app](https://plataforma-operacoes-industriais.vercel.app) · **Código:** [github.com/marcelopicinini/plataforma-operacoes-demo](https://github.com/marcelopicinini/plataforma-operacoes-demo) · clique em **"Entrar na demonstração (sem cadastro)"**. Funciona no computador e no celular. A base volta ao estado original todo dia, então pode mexer à vontade.
 
 ## Por onde começar (5 minutos)
 
