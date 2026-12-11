@@ -1,0 +1,76 @@
+// Textos curtos da demonstração: o ganho de cada tela e o que as telas sem dados fariam.
+
+export const BENEFICIO_DA_TELA: Record<string, string> = {
+  // PCP
+  "/pcp": "Antes, para saber onde estava uma OP e o que ela já tinha requisitado, era preciso abrir três ou quatro telas do ERP. Aqui basta o número. A carteira, a fila de cada máquina e as pendências que pedem decisão chegam montadas, sem planilha.",
+  "/pcp/visualizar": "A programação de cada máquina ficou disponível em qualquer computador da fábrica, hora a hora. Mais simples que a folha impressa, sempre atualizada e sem a poluição da tela do ERP.",
+  "/pcp/op": "Qualquer pessoa acha uma OP pelo número ou pelo nome do material e vê em qual máquina ela está e quando deve terminar, sem precisar perguntar ao PCP.",
+  "/pcp/carteira": "As pendências do dia aparecem montadas, separando o que está pronto para produzir do que ainda não está, sem ninguém exportar e formatar relatório. A entrada de pedidos contra a saída mostra a tendência de médio e longo prazo (hora extra à vista ou espaço para uma parada de máquina), e as liberações do comercial chegam sozinhas do ERP.",
+  "/pcp/diagnostico": "A programação inteira é conferida sozinha: OPs que vão atrasar e por quê, máquinas sobrecarregadas e trocas de ferramenta evitáveis aparecem antes de virar atraso.",
+  "/pcp/rastrear": "O atendimento responde \"quando sai o meu pedido?\" na hora: o pedido é ligado às OPs e a tela mostra a etapa atual e a data prevista de cada item.",
+  "/pcp/promessa": "O comercial consulta uma data de entrega realista antes de fechar o pedido: a plataforma simula a OP na fila real das máquinas.",
+  "/pcp/lead-time": "Cada cliente analisado separadamente, com entregas no prazo e em atraso, histórico e o tempo médio de cada item. Uma média única que mistura todos os clientes esconde quem está sendo mal atendido.",
+  "/pcp/sequenciar": "O coração do PCP. A plataforma conhece a origem e o destino de cada produto, os tempos de cada máquina, as paradas da fábrica e os fins de semana trabalhados, e sugere onde encaixar cada OP nova e uma data de entrega realista. O analista decide; a conta pesada fica com a plataforma.",
+  // Eficiência
+  "/eficiencia": "Para o gestor: os últimos 7 dias e o mês comparados com a base anterior, máquina a máquina, mostram o que melhorou e o que piorou e para onde olhar primeiro. Ninguém monta relatório.",
+  "/eficiencia/gestao-a-vista": "A operação inteira alinhada à mesma meta e entendendo o próprio desempenho ao longo do dia. Cada máquina tem o seu painel, que lê a máquina a cada 2 minutos e mostra meta e realizado na hora.",
+  "/eficiencia/oee": "OEE de cada máquina e de cada OP calculado sozinho com os dados do sensor e do ERP. Separa a perda em disponibilidade (máquina parada), desempenho (rodando abaixo do padrão) e qualidade (peça refugada), para saber onde atacar.",
+  "/eficiencia/paradas": "As paradas de cada máquina em Pareto: quanto do tempo da linha cada motivo consome, quantas vezes acontece e quanto dura cada ocorrência. Aparecem também as paradas raras e longas, que pedem um plano de engenharia e não uma ação do turno.",
+  "/eficiencia/velocidades": "A velocidade real de cada produto em peças por minuto, mês a mês, contra o padrão cadastrado. Os tempos usados na programação passam a refletir a fábrica, e uma queda de ritmo aparece no gráfico.",
+  "/eficiencia/analise-producao": "O relatório de produção que dependia do BI, atualizado uma vez por dia, agora é lido do ERP a cada hora e com o mesmo critério das outras telas.",
+  "/eficiencia/maquinas": "Os números consolidados de cada máquina: produção total e por dia e ocupação. Ajuda a decidir, por exemplo, levar um produto novo ou um desenvolvimento para uma linha ociosa.",
+  "/eficiencia/metas": "A engenharia mantém os tempos padrão atualizados de forma simples e rápida, a cada nova meta alcançada. No ERP, manter esse cadastro era trabalhoso, e ele ficava desatualizado.",
+  // Qualidade
+  "/qualidade": "A plataforma busca no ERP as OPs finalizadas no dia, cruza com o modelo de teste de cada família e já cria o laudo com o que deve ser testado e os requisitos. Ninguém redigita nada, e todos os laudos ficam num só lugar.",
+  "/qualidade/controle": "Cada amostra tem o seu local físico de armazenamento registrado junto do laudo: achar a peça guardada de um lote, meses depois, leva segundos.",
+  "/qualidade/consulta": "Antes, cada laudo era um Excel diferente e a média de uma família era calculada à mão. Aqui todos os laudos estão num registro só: filtrando por família e período, a média das amostras selecionadas sai pronta.",
+  "/qualidade/graficos": "Capacidade nova: comparar produtos, famílias e laudos, ver para onde cada característica está indo, a aprovação por família (reprovar o mesmo ensaio por meses indica especificação errada ou problema de processo) e quanto do que entra é testado ou só guardado.",
+  "/qualidade/reclamacoes": "Cada reclamação é rastreada sozinha: produto, nota fiscal, OP, data de produção, máquinas e o laudo do lote, já conferido. Economiza de meia hora a uma hora por dia da qualidade e a análise começa com os fatos na mesa.",
+  // Laboratório de amostras
+  // Manutenção
+  "/manutencao": "Chamados, preventivas e adequações de segurança num lugar só, na ordem de risco e prazo.",
+  "/manutencao/tecnico": "O técnico vê as atividades do dia no celular e registra o atendimento na hora, sem papel e sem redigitar.",
+  "/manutencao/painel": "Os gráficos da reunião de manutenção se montam sozinhos a partir dos chamados e do plano preventivo.",
+  "/manutencao/plano": "As preventivas são geradas no início de cada mês, direto nas pendências da equipe. Ao longo do mês, a gestão acompanha o que foi feito e o que falta, sem ninguém precisar lembrar de abrir ordem.",
+  "/manutencao/confiabilidade": "MTBF e MTTR calculados com as horas reais de produção do MES, não com estimativa.",
+  "/manutencao/nr": "Tudo o que um auditor pede sobre adequação às normas num lugar só: cada máquina com o seu risco, a pendência, o responsável, o prazo, o orçamento aprovado e a evidência do que já foi feito.",
+  "/manutencao/parada": "O planejamento da parada geral (demandas, orçamentos e agenda) num lugar só, com o realizado registrado.",
+  "/manutencao/solicitacoes": "Quem abriu um chamado acompanha a situação dele sem precisar ligar para a manutenção.",
+  "/manutencao/pendencias": "Cada técnico vê só o que está com ele, em ordem de urgência.",
+  "/manutencao/cadastros": "Equipamentos e equipe cadastrados uma vez e usados por todas as telas do módulo.",
+  // Desenvolvimento de novas peças
+  "/desenvolvimento": "As planilhas paralelas do comercial e do desenvolvimento viraram um fluxo só: solicitação, programação, entrega e retorno do cliente visíveis para todos, com históricos que antes não existiam.",
+  "/desenvolvimento/nova": "O pedido de uma peça nova entra num formulário único, com a data calculada pelo prazo do cliente. Nada se perde em e-mail ou planilha.",
+  "/desenvolvimento/programacao": "Uma programação única para comercial e engenharia, que respeita a capacidade de cada dia. Acabaram as duas planilhas que precisavam ser conciliadas.",
+  "/desenvolvimento/acompanhamento": "Onde está cada desenvolvimento, por representante, sem ligar para ninguém. A lista que era montada e enviada por e-mail agora é viva.",
+  "/desenvolvimento/aguardando-retorno": "As peças piloto entregues e ainda sem parecer do cliente aparecem com o tempo de espera, para ninguém esquecer de cobrar.",
+  "/desenvolvimento/analises": "Aprovação, prazo e motivos de reprovação calculados do histórico, com comparativo ano a ano, sem consolidar planilha.",
+  "/desenvolvimento/indicadores": "Os indicadores da semana saem prontos para a reunião.",
+  "/desenvolvimento/etiquetas": "As etiquetas das peças piloto saem preenchidas com os dados da ficha, prontas para imprimir.",
+  "/desenvolvimento/solicitacoes": "Os pedidos dos representantes entram por um canal único e viram ficha com um clique.",
+  "/desenvolvimento/solicitar": "O representante pede o desenvolvimento direto na plataforma e acompanha a situação.",
+  "/desenvolvimento/validacao": "Cada peça piloto é conferida pelo comercial antes de seguir ao cliente, com registro de quem validou.",
+  "/desenvolvimento/historico": "Todo o histórico de desenvolvimentos pesquisável num lugar só, o que antes ficava espalhado em planilhas.",
+  "/desenvolvimento/cadastro": "Clientes, famílias, ligas, geometrias e capacidade cadastrados uma vez; as outras telas usam isso para calcular prazos.",
+  // Gestão à vista na planta
+  "/tv": "Meta e realizado de cada linha num monitor na fábrica, atualizados em tempo real: a equipe acompanha o turno e reage ao desvio enquanto ainda dá tempo.",
+};
+
+export const TELA_SEM_DADOS: Record<string, string> = {
+  "/pcp/importar": "receber a programação exportada do ERP e transformá-la na fila de cada máquina",
+  "/pcp/revisao-final": "organizar a fila da inspeção final, com a ordem valendo para toda a equipe",
+  "/pcp/simulador": "testar cenários de programação antes de aplicá-los",
+  "/pcp/otimizador": "reordenar a fila automaticamente para reduzir trocas de ferramenta",
+  "/pcp/forecast": "projetar a demanda dos próximos meses a partir do histórico de pedidos",
+  "/pcp/calibracao": "ajustar os tempos padrão da programação a partir do que foi medido na fábrica",
+  "/pcp/materiais": "mostrar a necessidade de matéria-prima de cada OP programada",
+  "/pcp/ops-sem-material": "avisar quais OPs vão começar sem a matéria-prima disponível",
+  "/qualidade/importar-entregas": "mostrar todas as chegadas recentes de materiais e avisar a equipe da qualidade quando algum material chegou e ainda não foi testado",
+  "/qualidade/novo-ensaio": "registrar um ensaio avulso, fora dos laudos criados automaticamente",
+  "/qualidade/novo-modelo": "criar e editar os modelos de teste de cada família, com ensaios e especificações",
+  "/qualidade/catalogo": "manter o catálogo de tipos de ensaio usado por todos os modelos",
+  "/qualidade/especificacoes-ilegiveis": "listar os laudos com especificação que o sistema não consegue ler, para corrigir",
+  "/qualidade/documentos": "controlar os documentos do sistema de gestão da qualidade, com revisão e validade",
+  "/qualidade/fichas-tecnicas": "publicar as fichas técnicas dos produtos",
+  "/qualidade/auditorias": "planejar e registrar as auditorias internas",
+};
