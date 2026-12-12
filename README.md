@@ -8,6 +8,10 @@ Esta versão pública roda sobre uma **fábrica fictícia de metal mecânica** (
 
 **Demo:** [plataforma-operacoes-industriais.vercel.app](https://plataforma-operacoes-industriais.vercel.app) · **Código:** [github.com/marcelopicinini/plataforma-operacoes-demo](https://github.com/marcelopicinini/plataforma-operacoes-demo) · clique em **"Entrar na demonstração (sem cadastro)"**. Funciona no computador e no celular. A base volta ao estado original todo dia, então pode mexer à vontade.
 
+**Em 30 segundos:** numa fábrica, a informação de produção fica espalhada entre ERP, MES, sistema da qualidade e dezenas de planilhas. Esta plataforma junta tudo numa tela só, calcula sozinha os indicadores (OEE, paradas, prazos, risco de segurança) e responde perguntas em linguagem natural com um assistente de IA que consulta os dados.
+
+![Assistente de IA respondendo "qual linha piorou nesta semana e por quê?" consultando os dados da fábrica](docs/telas/assistente-ia.gif)
+
 ## Por onde começar (5 minutos)
 
 1. **Início**: o problema que a plataforma resolve, as integrações e o ganho por área.
@@ -28,6 +32,17 @@ Esta versão pública roda sobre uma **fábrica fictícia de metal mecânica** (
 | Manutenção | Chamados pelo celular, fila da equipe, plano anual de preventivas, MTBF/MTTR, parada programada |
 | NR-12 | Pendências por máquina com HRN e classe de risco, orçamentos, etapas e resumo em PDF para a diretoria |
 | TV | Meta e realizado de cada linha em tempo real, próximas OPs e trocas de ferramenta |
+
+## Telas
+
+| | |
+|---|---|
+| ![OEE: onde a linha perde tempo, em horas de máquina](docs/telas/oee.jpg) | ![Pareto das paradas por motivo](docs/telas/paradas.jpg) |
+| **OEE**: disponibilidade, desempenho e qualidade, e em qual das grandes perdas o tempo foi embora | **Paradas**: Pareto por motivo, com as paradas raras e longas destacadas |
+| ![Sequenciamento da produção](docs/telas/sequenciar.jpg) | ![Assistente de IA com as consultas feitas](docs/telas/assistente.jpg) |
+| **Sequenciar a produção**: onde encaixar cada OP nova, trocas de ferramenta e feriados sem decisão | **Assistente de IA**: a resposta lista as consultas que fez, para conferir |
+| ![Manutenção: chamados, atrasos e preventivas do mês](docs/telas/manutencao.jpg) | ![Conformidade NR-12 com HRN e investimento](docs/telas/nr.jpg) |
+| **Manutenção**: chamados abertos, o que precisa de atenção e preventivas do mês | **NR-12**: risco por máquina (HRN), investimento e prazos legais |
 
 ## Arquitetura
 

@@ -173,9 +173,9 @@ begin
   ab := (mref + time '09:12') at time zone 'America/Sao_Paulo';
   insert into public.manutencao_chamados (empresa_id, origem, aberto_em, solicitante, setor, local, descricao, urgencia, tipo,
     estado, iniciado_em, tecnico, tecnico_em, realizado_em, servico_realizado, horas_trabalhadas, fechado_em, custo_estimado)
-  values (emp, 'plataforma', ab, 'Fernanda Alves', 'Produção', 'Linha Beta', 'Rolamento do lote_parcial de tração com vibração alta, linha parada',
+  values (emp, 'plataforma', ab, 'Fernanda Alves', 'Produção', 'Linha Beta', 'Rolamento do rolete de tração com vibração alta, linha parada',
     'Máquina parada', 'Manutenção industrial', 'concluido', ab + interval '12 minutes', 'Igor Martins', ab + interval '12 minutes',
-    mref, 'Troca do rolamento e alinhamento do lote_parcial de tração', 3.4, ab + interval '3 hours 40 minutes', 1840.00);
+    mref, 'Troca do rolamento e alinhamento do rolete de tração', 3.4, ab + interval '3 hours 40 minutes', 1840.00);
 
   -- preventivas do mês corrente, ligadas ao plano (algumas já feitas, outras pendentes)
   for pid in select id from public.manutencao_plano where empresa_id = emp and extract(month from hoje)::smallint = any(meses) loop
@@ -224,7 +224,7 @@ begin
     (emp, parada_id, 'Caldeira', 'Inspeção de segurança NR-13', 'Preventiva', 'Inspeções Delta (fictícia)', 'Terceiro', 6800, 0, 6800, 'Aprovado', 'Pendente', 'Alta', true),
     (emp, parada_id, 'Ponte Rolante', 'Troca do cabo de aço', 'Manutencao', null, 'Misto', 5300, 3900, 1400, 'A orcar', 'Pendente', 'Media', false),
     (emp, parada_id, 'Prédio', 'Pintura de demarcação de piso', 'Melhoria', null, 'Interno', 3600, 3600, 0, 'Orcado', 'Pendente', 'Baixa', false),
-    (emp, parada_id, 'Pintura 02', 'Troca do lote_parcial de borracha e do mancal', 'Manutencao', 'Extrusão Técnica (fictícia)', 'Terceiro', 42000, 36000, 6000, 'A orcar', 'Pendente', 'Media', false),
+    (emp, parada_id, 'Pintura 02', 'Troca do rolete de borracha e do mancal', 'Manutencao', 'Extrusão Técnica (fictícia)', 'Terceiro', 42000, 36000, 6000, 'A orcar', 'Pendente', 'Media', false),
     (emp, parada_id, 'Chiller 01', 'Limpeza do condensador e carga de gás', 'Preventiva', null, 'Interno', 2100, 1500, 600, 'Dispensa orcamento', 'Pendente', 'Media', true);
 
   -- reunião de alinhamento da manutenção
@@ -275,7 +275,7 @@ begin
   insert into public.nr_pendencia (empresa_id, codigo, categoria, titulo, descricao_risco, acao_proposta, equipamento_id, local_id,
     normas, hrn, valor_estimado, origem_valor, status, responsavel, area_responsavel, prazo, proxima_etapa, proxima_etapa_em, concluida_em, fonte)
   select emp, 'A-' || g, 'risco_maquina',
-    'Proteção da zona de ' || (array['aplicação','lotes_parciais de tração','alimentação','estampagem','reprocesso'])[1 + g % 5] || ' · ' || e.nome,
+    'Proteção da zona de ' || (array['aplicação','roletes de tração','alimentação','estampagem','reprocesso'])[1 + g % 5] || ' · ' || e.nome,
     'Acesso à zona perigosa sem proteção fixa ou móvel intertravada.',
     'Instalar proteção móvel com chave de segurança monitorada por relé de segurança.',
     e.id, locais[1], array['NR-12'],
